@@ -25,9 +25,6 @@ Currently I'm a **Lab Member at the Ultra Low Temperature Lab, IISER Mohali**. E
 - **Lab Member**, Ultra Low Temperature Lab, IISER Mohali (Dec 2026 – present)
 - **Research Intern (hybrid)**, [PhInLAB, IIT Bombay](https://sites.google.com/view/phinlab/home) (May – Jul 2026)
 - **Research Intern**, IISER Mohali (May – Jul 2025)
-## Currently Learning
- 
-Nonlinear Dynamics and Chaos (Strogatz)
  
 ## Languages
  
