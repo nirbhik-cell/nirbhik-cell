@@ -34,7 +34,7 @@ English · Hindi · Punjabi · French
 ## Connect
  
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nirbhik-gupta)
-[![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:guptanirbhik@gmail.com)
+[![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ms24240@iisermohali.ac.in)
 [![Website](https://img.shields.io/badge/WEBSITE-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://nirbhik-cell.github.io)
 [![CV](https://img.shields.io/badge/CV-444444?style=for-the-badge&logo=readthedocs&logoColor=white)](https://nirbhik-cell.github.io/cv/)
  
