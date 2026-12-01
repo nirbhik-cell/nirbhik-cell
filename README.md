@@ -12,6 +12,7 @@ Currently I'm a **Lab Member at the Ultra Low Temperature Lab, IISER Mohali**. E
 | --- | --- |
 | [Chaos](https://github.com/nirbhik-cell/Chaos) | Numerical study of chaos in deterministic systems: logistic, tent, Hénon and cat maps, Lorenz and Rössler flows |
 | [PhotonicSim](https://github.com/nirbhik-cell/PhotonicSim) | Photonics simulation project |
+|[TDSE-Simulator](https://github.com/nirbhik-cell/TDSE-simulator)|Time-dependent Schrödinger equation solvers in Python (Crank–Nicolson, split-step Fourier) with tunneling and double-slit demos.|
 | [nirbhik-cell.github.io](https://github.com/nirbhik-cell/nirbhik-cell.github.io) | Source of my personal website |
  
 ## Tech Stack
